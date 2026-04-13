@@ -1,0 +1,139 @@
+EDU Flow - Features
+
+1. User Management
+
+· User registration and login system
+
+· Email verification for secure access
+
+· Role-based access (Student / Faculty)
+
+· Profile management (name, directory,
+account info)
+
+2. Student Module
+
+· Enroll in available courses
+
+· View enrolled course contents
+
+· Submit assignments within deadline
+
+· Participate in quizzes
+
+· View quiz and assignment marks
+
+· Receive feedback from faculty
+
+· Send and receive messages
+
+3. Faculty Module
+
+· Create and manage courses
+
+· Upload course contents and materials
+
+. Post announcements for courses
+
+· Create assignments and quizzes
+
+· Evaluate assignments and quizzes
+
+· Provide marks and feedback
+
+· Communicate with students via
+messaging system
+
+4. Course Management
+
+. Course creation and update by faculty
+
+. Student enrollment in courses
+
+· Course content organization
+
+· Comment system on course posts
+
+5. Assignment
+Management
+
+· Assignment creation with title, file, and
+
+deadline
+
+· Assignment submission tracking
+
+. Time-based submission monitoring
+
+· Assignment grading by faculty
+
+· Feedback provided to students
+
+6. Quiz Management
+
+· Quiz creation with time limits
+
+· Quiz participation by students
+
+· Automatic or manual marking
+
+· Quiz marks storage and display
+
+7. Announcement System
+
+· Faculty can post announcements
+
+· Announcements may include images,
+files, and links
+
+· Students receive announcements
+instantly
+
+Announcement history maintained
+
+8. Notification System
+
+· Automatic notifications for:
+
+. New announcements
+
+· Assignment deadlines
+
+· Quiz schedules
+
+· Time and date-based alerts
+
+9. Messaging System
+
+· One-to-one messaging between users
+
+· Student-to-student and faculty-to-
+student communication
+
+· Message sender and receiver tracking
+
+· Time-stamped messages
+
+10. GitHub Integration
+
+· GitHub profile linking with user account
+
+· Repository links for coursework
+
+..
+· Group project repository support
+
+· Centralized access to project links
+
+11. Grading & Feedback
+System
+
+· Assignment grading per student
+
+· Quiz grading per student
+
+· Feedback storage and retrieval
+
+· Transparent marks viewing
+
+These are the requirements.
